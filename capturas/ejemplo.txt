@@ -1,1 +1,19 @@
+#A continuación, se muestran algunas de las interfaces principales del sistema:
 
+### Inicio de sesión
+![Login](capturas/login.png)
+
+### Acceso sin login
+![noLogin](capturas/noLogin.png)
+
+### Panel administrativo
+![index](capturas/index.png)
+
+### Lista de mecanicos
+![verMecanicos](capturas/verMecanicos.png)
+
+### Registro de reparacion
+![altaReparacion](capturas/altaReparacion.png)
+
+### Lista de reparaciones
+![verReparacion](capturas/verReparacion.png)
